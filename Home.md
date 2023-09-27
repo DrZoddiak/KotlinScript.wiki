@@ -80,7 +80,8 @@ the script is placed at `./config/scripting-host/scripts/` in your server.
 If the script has any errors they will be displayed in the logs.
 
 You can find this script [with the other examples here](). This script attempts to import `org.invalid`
-![img.png](img.png)
+
+![](https://imgur.com/nlK79JB)
 
 # Writing these scripts with no IDE support?!
 With the power of IntelliJ we have harnessed the power to bring you IDE support!
