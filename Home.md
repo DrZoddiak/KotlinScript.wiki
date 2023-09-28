@@ -1,6 +1,6 @@
 Welcome to KotlinScript!
 
-This project is [primarily a SpongePowered plugin]() that enables scripts to run using the Spongepowered API
+This project is [primarily a SpongePowered plugin](https://ore.spongepowered.org/DrZoddiak/KotlinScript) that enables scripts to run using the Spongepowered API
 
 # Writing a script
 Scripts require a file extension of `.plugin.kts` -- ex: `helloworld.plugin.kts`
@@ -43,7 +43,7 @@ onPlayerJoin {
     }
 }
 ```
-Scripts also have a way to write commands easily
+### Scripts also have a way to write commands easily
 ```kt
 import me.zodd.*
 import net.kyori.adventure.text.Component
@@ -69,6 +69,13 @@ ScriptCommandManager {
             requireOne(playerParam).kick(reason)
             //Commands require a CommandResult
             //success() or error(Component)
+            success()
+        }
+    }
+
+    //You can write multiple commands
+    command("...") {
+        executes {
             success()
         }
     }
