@@ -22,7 +22,7 @@ but it's always best to provide them when possible.
 //import me.zodd.Logger
 Logger.info("Hello World!")
 ```
-Scripts have access to Events, and scripts can have multiple events in one file.
+#### Scripts have access to Events, and scripts can have multiple events in one file.
 ```kt
 //We can also use wildcard imports
 import me.zodd.*
@@ -43,7 +43,7 @@ onPlayerJoin {
     }
 }
 ```
-### Scripts also have a way to write commands easily
+#### Scripts also have a way to write commands easily
 ```kt
 import me.zodd.*
 import net.kyori.adventure.text.Component
@@ -98,5 +98,4 @@ To make use of this feature is simple, you simply need to provide the `script-ru
 in IntelliJ and the IDE should recognize the new script definitions and provide your scripts
 with proper support!
 
-## That sounds hard though!
-[Here's a template repo that you simply need copy and write scripts!](https://github.com/DrZoddiak/KotlinScriptingExampleRepo)
+[If that sounds hard, then here's a template repo that you simply need copy and write scripts!](https://github.com/DrZoddiak/KotlinScriptingExampleRepo)
