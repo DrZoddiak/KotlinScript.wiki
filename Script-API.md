@@ -42,19 +42,18 @@ onServerStarted {
   //You can call cause(),context(),etc.. here
 }
 ```
-
 # Managers
-`val | Type`
+`val | Type | Equivalent method call`
 ```
-SpongeServer | Server
-SpongePluginManager | PluginManager
-SpongeCommandManager | CommandManager (Sponge)
-SpongeEventManager | EventManager
-SpongeServerServiceManager | ServiceProvider.ServerScoped
-SpongeGameServiceManager | ServiceProvider.GameScoped
-SpongeScheduler | Scheduler
-SpongeAsyncSchedluer | Scheduler
-Container | PluginContainer
-Logger | Logger
-ScriptCommandManager | CommandManager (me.zodd)
+SpongeServer | Server | Sponge#Server
+SpongePluginManager | PluginManager | Sponge#pluginManager
+SpongeCommandManager | CommandManager (Sponge) | Sponge#server#commandManager
+SpongeEventManager | EventManager | Sponge#eventManager
+SpongeServerServiceManager | ServiceProvider.ServerScoped | Sponge#server#serviceProvider
+SpongeGameServiceManager | ServiceProvider.GameScoped | Sponge#serviceProvider
+SpongeScheduler | Scheduler | Sponge#server#scheduler
+SpongeAsyncSchedluer | Scheduler | Sponge#asnycScheduler
+Container | PluginContainer | API#container
+Logger | Logger | API#logger
+ScriptCommandManager | CommandManager (me.zodd) | CommandManager
 ```
