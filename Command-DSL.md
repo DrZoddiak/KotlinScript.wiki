@@ -1,5 +1,3 @@
-# Command DSL
-
 The command DSL is more or less a wrapper around Sponge's command
 builder.
 
