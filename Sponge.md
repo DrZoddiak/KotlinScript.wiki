@@ -1,4 +1,4 @@
-#### Scripts also have a way to write commands easily
+# Scripts have a way to write commands easily
 ```kt
 import me.zodd.*
 import net.kyori.adventure.text.Component
