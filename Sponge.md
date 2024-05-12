@@ -1,4 +1,3 @@
-```
 #### Scripts also have a way to write commands easily
 ```kt
 import me.zodd.*
