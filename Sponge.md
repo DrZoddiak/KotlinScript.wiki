@@ -36,24 +36,6 @@ ScriptCommandManager {
     }
 }
 ```
-# Loading scripts
-To load a script and see all of its glory you simply need to ensure the plugin is on the server, and
-the script is placed at `./config/scripting-host/scripts/` in your server. 
-If the script has any errors they will be displayed in the logs.
-
-You can find this script [with the other examples here](). This script attempts to import `org.invalid`
-
-![](https://imgur.com/nlK79JB)
-[Error Handling example](https://imgur.com/nlK79JB)
-
-# Writing these scripts with no IDE support?!
-With the power of IntelliJ we have harnessed the power to bring you IDE support!
-
-To make use of this feature is simple, you simply need to provide the `script-runtime` to the classpath
-in IntelliJ and the IDE should recognize the new script definitions and provide your scripts
-with proper support!
-
-[If that sounds hard, then here's a template repo that you simply need copy and write scripts!](https://github.com/DrZoddiak/KotlinScriptingExampleRepo)
 
 The command DSL is more or less a wrapper around Sponge's command
 builder.
